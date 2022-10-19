@@ -1,4 +1,4 @@
 Welcome to the sage wiki!
 
-Error Types 
+[Error Types](https://github.com/2gauravc/sage/wiki/Error-Types)
 
