@@ -16,10 +16,14 @@
 A. List 150 questions and ask on Sage:  
 - Likely success: ~70   
 - Likely failures: ~80   
+
 B. Provide right SQLs for the failures via Sage Front End (~80)   
+
 C. Split the failures into Train / Test (70:30)   
 - Train samples 56 (70% of 80)   
+
 D. Train the mode   
+
 E. Run the model on Test (~24) + Earlier successes (~70)   
 
 
