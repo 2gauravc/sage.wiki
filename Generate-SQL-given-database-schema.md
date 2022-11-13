@@ -31,8 +31,11 @@ A common relationship cardinality is one-to-many or its inverse many-to-one. The
 
 | # | Query part | Field                                                                                                                                                                  |
 |---|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1 | SELECT     | Numerical high cardinality fields (except PK, FK) (avg, sum, min, max..,)  count(*) Showing high cardinality fields (not PK; e.g. customer name) gives better context  |
+| 1 | SELECT     | Numerical high cardinality fields (except PK, FK) (avg, sum, min, max..,)  count(*) Showing high cardinality fields (> 0.95) (not PK; e.g. customer name) gives better context  |
 | 2 | WHERE      | - Low cardinality, categorical fields (e.g. country = France) - High cardinality (not PK) (e.g. Customer %like% Reliance)                                              |
 | 3 | GROUP BY   | - Low cardinality, categorical fields (e.g. country = France)                                                                                                          |
+
+#### "Customer" Table 
+
 
 
