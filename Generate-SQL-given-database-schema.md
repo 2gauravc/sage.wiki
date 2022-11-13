@@ -37,5 +37,5 @@ A common relationship cardinality is one-to-many or its inverse many-to-one. The
 
 #### "Customer" Table 
 
-
+https://www.borealisai.com/research-blogs/introduction-cross-domain-text-sql-semantic-parsing/
 
